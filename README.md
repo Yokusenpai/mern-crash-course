@@ -1,6 +1,6 @@
 # Product Store
 
-This is a simple e-commerce application i built using the MERN stack. It allows users to browse and 'add' products from a store.
+This is a simple e-commerce application i built using the MERN stack. It allows users to browse and 'add' products to a store.
 
 ## Features
 
